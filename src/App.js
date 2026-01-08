@@ -3,6 +3,7 @@ import "./App.css";
 import Navbar from "./components/Navbar";
 import Form from "./components/Form";
 import Table from "./components/Table";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import { useEffect, useState } from "react";
 
 function App() {
@@ -42,6 +43,7 @@ function App() {
         deleteEmp={deleteEmployee}
         selectEmp={selectEmployee}
       />
+      <SpeedInsights />
     </div>
   );
 }
